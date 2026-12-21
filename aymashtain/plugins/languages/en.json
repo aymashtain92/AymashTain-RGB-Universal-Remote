@@ -1,0 +1,19 @@
+{
+  "code": "en",
+  "name": "English",
+  "rtl": false,
+  "version": "1.0",
+  "strings": {
+    "app.title": "AymashTain LED RGB Remote",
+    "tab.connect": "Connect",
+    "tab.remote": "Remote",
+    "tab.music": "Music & Media",
+    "tab.sweep": "Sweep",
+    "tab.camera": "Camera",
+    "tab.console": "Console",
+    "tab.lab": "Lab",
+    "tab.events": "Events",
+    "tab.options": "Options",
+    "sweep.user_notice": "Please wait - don't be alarmed by the lights changing, it's part of the test."
+  }
+}

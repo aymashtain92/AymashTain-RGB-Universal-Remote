@@ -1,0 +1,15 @@
+{
+  "name": "Light",
+  "mode": "light",
+  "version": "1.0",
+  "colors": {
+    "bg": "#f5f7fb",
+    "surface": "#ffffff",
+    "text": "#1a202c",
+    "muted_text": "#5a6578",
+    "accent": "#2563eb",
+    "border": "#cbd5e1",
+    "danger": "#dc2626",
+    "success": "#16a34a"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "code": "ar",
+  "name": "العربية",
+  "rtl": true,
+  "version": "1.0",
+  "strings": {
+    "app.title": "AymashTain جهاز تحكم LED RGB",
+    "tab.connect": "الاتصال",
+    "tab.remote": "التحكم",
+    "tab.music": "الموسيقى والوسائط",
+    "tab.sweep": "المسح",
+    "tab.camera": "الكاميرا",
+    "tab.console": "وحدة التحكم",
+    "tab.lab": "المختبر",
+    "tab.events": "الأحداث",
+    "tab.options": "الخيارات",
+    "menu.settings": "الإعدادات",
+    "menu.diagnostics": "تشغيل التشخيص",
+    "dialog.save": "حفظ",
+    "dialog.apply": "تطبيق",
+    "dialog.cancel": "إلغاء",
+    "sweep.user_notice": "وضع المستخدم - يتم التحكم في ميزات المطور من الإعدادات."
+  }
+}

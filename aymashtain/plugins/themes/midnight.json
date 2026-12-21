@@ -1,0 +1,15 @@
+{
+  "name": "Midnight Indigo",
+  "mode": "dark",
+  "version": "1.0",
+  "colors": {
+    "bg": "#0b0d17",
+    "surface": "#141829",
+    "text": "#eef2ff",
+    "muted_text": "#94a3b8",
+    "accent": "#6366f1",
+    "border": "#262d47",
+    "danger": "#dc2626",
+    "success": "#22c55e"
+  }
+}

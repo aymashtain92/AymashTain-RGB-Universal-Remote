@@ -1,0 +1,15 @@
+{
+  "name": "Dark",
+  "mode": "dark",
+  "version": "1.0",
+  "colors": {
+    "bg": "#151821",
+    "surface": "#1e2230",
+    "text": "#e6eaf2",
+    "muted_text": "#9aa4b8",
+    "accent": "#4c8bf5",
+    "border": "#2f3649",
+    "danger": "#e05252",
+    "success": "#3fb950"
+  }
+}
